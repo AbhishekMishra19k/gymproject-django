@@ -1,0 +1,15 @@
+{% include 'goldenapp/header.html' %}
+
+<div style="text-align:center;padding:50px;background:#111;color:white;">
+<h2 style="color:red;">Our Features</h2>
+
+{% for f in features %}
+<div style="background:#1a1a1a;padding:15px;margin:10px;
+display:inline-block;width:200px;box-shadow:0 0 10px red;">
+{{ f }}
+</div>
+{% endfor %}
+
+</div>
+
+{% include 'goldenapp/footer.html' %}

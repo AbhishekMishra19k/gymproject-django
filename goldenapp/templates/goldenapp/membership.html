@@ -1,0 +1,16 @@
+{% include 'goldenapp/header.html' %}
+
+<div style="text-align:center;padding:50px;background:black;color:white;">
+<h2 style="color:red;">Membership Plans</h2>
+
+{% for p in plans %}
+<div style="background:#1a1a1a;padding:20px;margin:15px;
+display:inline-block;width:200px;box-shadow:0 0 15px red;">
+<h3>{{ p.name }}</h3>
+<p>{{ p.price }}</p>
+</div>
+{% endfor %}
+
+</div>
+
+{% include 'goldenapp/footer.html' %}
